@@ -62,7 +62,7 @@ My work combines:
       <h3>AI &amp; developer tooling</h3>
       <br>
       <img src="https://img.shields.io/badge/OpenAI-25282e?style=for-the-badge&amp;logo=openai&amp;logoColor=white" alt="OpenAI">&nbsp;<img src="https://img.shields.io/badge/Claude-B75E43?style=for-the-badge&amp;logo=claude&amp;logoColor=white" alt="Claude"><br><br>
-      <img src="https://img.shields.io/badge/Claude_Code-B75E43?style=for-the-badge&amp;logo=claude&amp;logoColor=white" alt="Claude Code"><br><br>
+      <img src="https://img.shields.io/badge/Claude_Code-B75E43?style=for-the-badge&amp;logo=claude&amp;logoColor=white" alt="Claude Code">&nbsp;<img src="https://img.shields.io/badge/Codex-25282e?style=for-the-badge&amp;logo=openai&amp;logoColor=white" alt="OpenAI Codex"><br><br>
     </td>
   </tr>
 </table>
