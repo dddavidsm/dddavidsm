@@ -37,61 +37,45 @@ My work combines:
 
 ## Technologies & tools
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top" align="center">
-      <h3>Languages & frontend</h3>
-      <p>
-        <img src="https://skillicons.dev/icons?i=ts,js,py,php,java,html,css,react,nextjs,vue&perline=5" />
-      </p>
-    </td>
-    <td width="50%" valign="top" align="center">
-      <h3>Backend & data</h3>
-      <p>
-        <img src="https://skillicons.dev/icons?i=nodejs,laravel,mysql,postgres,mongodb,supabase&perline=3" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top" align="center">
-      <h3>Infrastructure & development</h3>
-      <p>
-        <img src="https://skillicons.dev/icons?i=git,github,gitlab,docker,nginx,vercel,cloudflare,vscode&perline=4" />
-      </p>
-    </td>
-    <td width="50%" valign="top" align="center">
-      <h3>AI & developer tooling</h3>
-      <p>
-        <img src="https://img.shields.io/badge/OpenAI-111111?style=for-the-badge&logo=openai&logoColor=white" />
-        <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" />
-      </p>
-      <p>
-        <img src="https://img.shields.io/badge/Claude_Code-C98A6B?style=for-the-badge&logo=claude&logoColor=white" />
-        <img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" />
-      </p>
-    </td>
-  </tr>
-</table>
+### Languages & frontend
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts" width="5%" alt="TypeScript" title="TypeScript"><img src="./assets/profile/spacer.svg" width="5.3%" height="1" alt=""><img src="https://skillicons.dev/icons?i=js" width="5%" alt="JavaScript" title="JavaScript"><img src="./assets/profile/spacer.svg" width="5.3%" height="1" alt=""><img src="https://skillicons.dev/icons?i=py" width="5%" alt="Python" title="Python"><img src="./assets/profile/spacer.svg" width="5.3%" height="1" alt=""><img src="https://skillicons.dev/icons?i=php" width="5%" alt="PHP" title="PHP"><img src="./assets/profile/spacer.svg" width="5.3%" height="1" alt=""><img src="https://skillicons.dev/icons?i=java" width="5%" alt="Java" title="Java"><img src="./assets/profile/spacer.svg" width="5.3%" height="1" alt=""><img src="https://skillicons.dev/icons?i=html" width="5%" alt="HTML5" title="HTML5"><img src="./assets/profile/spacer.svg" width="5.3%" height="1" alt=""><img src="https://skillicons.dev/icons?i=css" width="5%" alt="CSS3" title="CSS3"><img src="./assets/profile/spacer.svg" width="5.3%" height="1" alt=""><img src="https://skillicons.dev/icons?i=react" width="5%" alt="React" title="React"><img src="./assets/profile/spacer.svg" width="5.3%" height="1" alt=""><img src="https://skillicons.dev/icons?i=nextjs" width="5%" alt="Next.js" title="Next.js"><img src="./assets/profile/spacer.svg" width="5.3%" height="1" alt=""><img src="https://skillicons.dev/icons?i=vue" width="5%" alt="Vue.js" title="Vue.js">
+</p>
+
+### Backend & data
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs" width="5%" alt="Node.js" title="Node.js"><img src="./assets/profile/spacer.svg" width="13.6%" height="1" alt=""><img src="https://skillicons.dev/icons?i=laravel" width="5%" alt="Laravel" title="Laravel"><img src="./assets/profile/spacer.svg" width="13.6%" height="1" alt=""><img src="https://skillicons.dev/icons?i=mysql" width="5%" alt="MySQL" title="MySQL"><img src="./assets/profile/spacer.svg" width="13.6%" height="1" alt=""><img src="https://skillicons.dev/icons?i=postgres" width="5%" alt="PostgreSQL" title="PostgreSQL"><img src="./assets/profile/spacer.svg" width="13.6%" height="1" alt=""><img src="https://skillicons.dev/icons?i=mongodb" width="5%" alt="MongoDB" title="MongoDB"><img src="./assets/profile/spacer.svg" width="13.6%" height="1" alt=""><img src="https://skillicons.dev/icons?i=supabase" width="5%" alt="Supabase" title="Supabase">
+</p>
+
+### Infrastructure & development
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git" width="5%" alt="Git" title="Git"><img src="./assets/profile/spacer.svg" width="8.3%" height="1" alt=""><img src="https://skillicons.dev/icons?i=github" width="5%" alt="GitHub" title="GitHub"><img src="./assets/profile/spacer.svg" width="8.3%" height="1" alt=""><img src="https://skillicons.dev/icons?i=gitlab" width="5%" alt="GitLab" title="GitLab"><img src="./assets/profile/spacer.svg" width="8.3%" height="1" alt=""><img src="https://skillicons.dev/icons?i=docker" width="5%" alt="Docker" title="Docker"><img src="./assets/profile/spacer.svg" width="8.3%" height="1" alt=""><img src="https://skillicons.dev/icons?i=nginx" width="5%" alt="NGINX" title="NGINX"><img src="./assets/profile/spacer.svg" width="8.3%" height="1" alt=""><img src="https://skillicons.dev/icons?i=vercel" width="5%" alt="Vercel" title="Vercel"><img src="./assets/profile/spacer.svg" width="8.3%" height="1" alt=""><img src="https://skillicons.dev/icons?i=cloudflare" width="5%" alt="Cloudflare" title="Cloudflare"><img src="./assets/profile/spacer.svg" width="8.3%" height="1" alt=""><img src="https://skillicons.dev/icons?i=vscode" width="5%" alt="Visual Studio Code" title="Visual Studio Code">
+</p>
+
+### AI & developer tooling
+
+<p align="center">
+  <img src="https://img.shields.io/badge/OpenAI-111111?style=for-the-badge&logo=openai&logoColor=white" width="10%" alt="OpenAI"><img src="./assets/profile/spacer.svg" width="17%" height="1" alt=""><img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" width="10%" alt="Claude"><img src="./assets/profile/spacer.svg" width="17%" height="1" alt=""><img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" width="14%" alt="Claude Code"><img src="./assets/profile/spacer.svg" width="17%" height="1" alt=""><img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" width="13%" alt="Databricks">
+</p>
 
 ---
 
 ## Featured project
 
-<table width="100%">
-  <tr>
-    <td align="left">
-      <h3>Personal portfolio</h3>
-      <p>
+
+<h3>Personal portfolio</h3>
+<p>
         My portfolio showcases selected work, technical direction and the type of products and solutions I build.
-      </p>
-      <p>
+</p>
+<p>
         <a href="https://dddavidsm.github.io/dddavidsm/">
           <img src="https://img.shields.io/badge/View%20portfolio-111111?style=for-the-badge&logo=githubpages&logoColor=white" alt="View portfolio">
         </a>
-      </p>
-    </td>
-  </tr>
-</table>
+</p>
+    
 
 ---
 
