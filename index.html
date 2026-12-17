@@ -107,6 +107,7 @@ const coverImages={
  field:['tdc','Pantallas reales de captura de datos e inspección visual de TDC'],
  padel:['badia-padel-tour','Pista de pádel y página real de pistas disponibles de Badia Padel Tour']
 };
+function tags(p){return `<div class="tags">${p.tags.map(t=>`<span class="tag">${t}</span>`).join('')}</div>`}
 function visual(p,detail=false){
  const cover=coverImages[p.id];
  if(!cover)return '';
