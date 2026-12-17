@@ -37,29 +37,35 @@ My work combines:
 
 ## Technologies & tools
 
-### Languages & frontend
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts" width="5%" alt="TypeScript" title="TypeScript"><img src="./assets/profile/spacer.svg" width="5.3%" height="1" alt=""><img src="https://skillicons.dev/icons?i=js" width="5%" alt="JavaScript" title="JavaScript"><img src="./assets/profile/spacer.svg" width="5.3%" height="1" alt=""><img src="https://skillicons.dev/icons?i=py" width="5%" alt="Python" title="Python"><img src="./assets/profile/spacer.svg" width="5.3%" height="1" alt=""><img src="https://skillicons.dev/icons?i=php" width="5%" alt="PHP" title="PHP"><img src="./assets/profile/spacer.svg" width="5.3%" height="1" alt=""><img src="https://skillicons.dev/icons?i=java" width="5%" alt="Java" title="Java"><img src="./assets/profile/spacer.svg" width="5.3%" height="1" alt=""><img src="https://skillicons.dev/icons?i=html" width="5%" alt="HTML5" title="HTML5"><img src="./assets/profile/spacer.svg" width="5.3%" height="1" alt=""><img src="https://skillicons.dev/icons?i=css" width="5%" alt="CSS3" title="CSS3"><img src="./assets/profile/spacer.svg" width="5.3%" height="1" alt=""><img src="https://skillicons.dev/icons?i=react" width="5%" alt="React" title="React"><img src="./assets/profile/spacer.svg" width="5.3%" height="1" alt=""><img src="https://skillicons.dev/icons?i=nextjs" width="5%" alt="Next.js" title="Next.js"><img src="./assets/profile/spacer.svg" width="5.3%" height="1" alt=""><img src="https://skillicons.dev/icons?i=vue" width="5%" alt="Vue.js" title="Vue.js">
-</p>
-
-### Backend & data
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs" width="5%" alt="Node.js" title="Node.js"><img src="./assets/profile/spacer.svg" width="13.6%" height="1" alt=""><img src="https://skillicons.dev/icons?i=laravel" width="5%" alt="Laravel" title="Laravel"><img src="./assets/profile/spacer.svg" width="13.6%" height="1" alt=""><img src="https://skillicons.dev/icons?i=mysql" width="5%" alt="MySQL" title="MySQL"><img src="./assets/profile/spacer.svg" width="13.6%" height="1" alt=""><img src="https://skillicons.dev/icons?i=postgres" width="5%" alt="PostgreSQL" title="PostgreSQL"><img src="./assets/profile/spacer.svg" width="13.6%" height="1" alt=""><img src="https://skillicons.dev/icons?i=mongodb" width="5%" alt="MongoDB" title="MongoDB"><img src="./assets/profile/spacer.svg" width="13.6%" height="1" alt=""><img src="https://skillicons.dev/icons?i=supabase" width="5%" alt="Supabase" title="Supabase">
-</p>
-
-### Infrastructure & development
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git" width="5%" alt="Git" title="Git"><img src="./assets/profile/spacer.svg" width="8.3%" height="1" alt=""><img src="https://skillicons.dev/icons?i=github" width="5%" alt="GitHub" title="GitHub"><img src="./assets/profile/spacer.svg" width="8.3%" height="1" alt=""><img src="https://skillicons.dev/icons?i=gitlab" width="5%" alt="GitLab" title="GitLab"><img src="./assets/profile/spacer.svg" width="8.3%" height="1" alt=""><img src="https://skillicons.dev/icons?i=docker" width="5%" alt="Docker" title="Docker"><img src="./assets/profile/spacer.svg" width="8.3%" height="1" alt=""><img src="https://skillicons.dev/icons?i=nginx" width="5%" alt="NGINX" title="NGINX"><img src="./assets/profile/spacer.svg" width="8.3%" height="1" alt=""><img src="https://skillicons.dev/icons?i=vercel" width="5%" alt="Vercel" title="Vercel"><img src="./assets/profile/spacer.svg" width="8.3%" height="1" alt=""><img src="https://skillicons.dev/icons?i=cloudflare" width="5%" alt="Cloudflare" title="Cloudflare"><img src="./assets/profile/spacer.svg" width="8.3%" height="1" alt=""><img src="https://skillicons.dev/icons?i=vscode" width="5%" alt="Visual Studio Code" title="Visual Studio Code">
-</p>
-
-### AI & developer tooling
-
-<p align="center">
-  <img src="https://img.shields.io/badge/OpenAI-111111?style=for-the-badge&logo=openai&logoColor=white" width="10%" alt="OpenAI"><img src="./assets/profile/spacer.svg" width="17%" height="1" alt=""><img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" width="10%" alt="Claude"><img src="./assets/profile/spacer.svg" width="17%" height="1" alt=""><img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" width="14%" alt="Claude Code"><img src="./assets/profile/spacer.svg" width="17%" height="1" alt=""><img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" width="13%" alt="Databricks">
-</p>
+<table>
+  <tr>
+    <td align="center" valign="top">
+      <img src="./assets/profile/spacer.svg" width="400" height="1" alt=""><br>
+      <h3>Languages &amp; frontend</h3>
+      <img src="https://skillicons.dev/icons?i=ts,js,py,php,java&amp;perline=5" alt="ts,js,py,php,java"><br><br>
+      <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,vue&amp;perline=5" alt="html,css,react,nextjs,vue"><br><br>
+    </td>
+    <td align="center" valign="top">
+      <img src="./assets/profile/spacer.svg" width="400" height="1" alt=""><br>
+      <h3>Backend &amp; data</h3>
+      <img src="https://skillicons.dev/icons?i=nodejs,laravel,mysql&amp;perline=5" alt="nodejs,laravel,mysql"><br><br>
+      <img src="https://skillicons.dev/icons?i=postgres,mongodb,supabase&amp;perline=5" alt="postgres,mongodb,supabase"><br><br>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      <h3>Infrastructure &amp; development</h3>
+      <img src="https://skillicons.dev/icons?i=git,github,gitlab,docker&amp;perline=5" alt="git,github,gitlab,docker"><br><br>
+      <img src="https://skillicons.dev/icons?i=nginx,vercel,cloudflare,vscode&amp;perline=5" alt="nginx,vercel,cloudflare,vscode"><br><br>
+    </td>
+    <td align="center" valign="top">
+      <h3>AI &amp; developer tooling</h3>
+      <br>
+      <img src="https://img.shields.io/badge/OpenAI-25282e?style=for-the-badge&amp;logo=openai&amp;logoColor=white" alt="OpenAI">&nbsp;<img src="https://img.shields.io/badge/Claude-B75E43?style=for-the-badge&amp;logo=claude&amp;logoColor=white" alt="Claude"><br><br>
+      <img src="https://img.shields.io/badge/Claude_Code-B75E43?style=for-the-badge&amp;logo=claude&amp;logoColor=white" alt="Claude Code"><br><br>
+    </td>
+  </tr>
+</table>
 
 ---
 
