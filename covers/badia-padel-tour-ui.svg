@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Ilustración conceptual de Badia Padel Tour: selector de pistas y agenda de reservas">
+<defs>
+ <radialGradient id="bg"><stop stop-color="#184052"/><stop offset="1" stop-color="#07121e"/></radialGradient>
+ <linearGradient id="frame" x2="0.8" y2="1"><stop stop-color="#406479"/><stop offset=".45" stop-color="#1b374a"/><stop offset="1" stop-color="#0b1c2b"/></linearGradient>
+ <linearGradient id="screen" x2="0" y2="1"><stop stop-color="#122c3d"/><stop offset="1" stop-color="#0b1b2b"/></linearGradient>
+ <linearGradient id="court" x2="1" y2="1"><stop stop-color="#1685aa"/><stop offset="1" stop-color="#145379"/></linearGradient>
+ <linearGradient id="lime" x2="1" y2="1"><stop stop-color="#c1f75d"/><stop offset="1" stop-color="#80c72d"/></linearGradient>
+ <filter id="shadow" x="-25%" y="-30%" width="150%" height="170%"><feGaussianBlur stdDeviation="17"/></filter>
+ <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#285063" stroke-width="1"/></pattern>
+</defs>
+<rect width="1200" height="800" fill="url(#bg)"/>
+<path d="M0 495L1200 495V800H0Z" fill="url(#grid)" opacity=".42"/>
+<g fill="none" stroke="#337088" stroke-width="1" opacity=".34">
+<path d="M-420 800 L243 495"/><path d="M-335 800 L272.75 495"/><path d="M-250 800 L302.5 495"/><path d="M-165 800 L332.25 495"/><path d="M-80 800 L362 495"/><path d="M5 800 L391.75 495"/><path d="M90 800 L421.5 495"/><path d="M175 800 L451.25 495"/><path d="M260 800 L481 495"/><path d="M345 800 L510.75 495"/><path d="M430 800 L540.5 495"/><path d="M515 800 L570.25 495"/><path d="M600 800 L600 495"/><path d="M685 800 L629.75 495"/><path d="M770 800 L659.5 495"/><path d="M855 800 L689.25 495"/><path d="M940 800 L719 495"/><path d="M1025 800 L748.75 495"/><path d="M1110 800 L778.5 495"/><path d="M1195 800 L808.25 495"/><path d="M1280 800 L838 495"/><path d="M1365 800 L867.75 495"/><path d="M1450 800 L897.5 495"/><path d="M1535 800 L927.25 495"/><path d="M1620 800 L957 495"/>
+<path d="M0 519H1200"/><path d="M0 544H1200"/><path d="M0 573H1200"/><path d="M0 608H1200"/><path d="M0 651H1200"/><path d="M0 703H1200"/><path d="M0 766H1200"/>
+</g>
+<ellipse cx="605" cy="686" rx="475" ry="31" fill="#020a10" opacity=".8" filter="url(#shadow)"/>
+<rect x="76" y="115" width="1048" height="558" rx="24" fill="#06121d" stroke="#31546a" stroke-width="2"/>
+<rect x="76" y="104" width="1048" height="558" rx="24" fill="url(#frame)" stroke="#52778b" stroke-width="2"/>
+<rect x="85" y="113" width="1030" height="540" rx="17" fill="url(#screen)" stroke="#19384c"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="108" y="136" width="48" height="43" rx="10" fill="#a5e842"/>
+<path d="M119 146h15q12 0 12 11t-12 11h-15z M127 152v10h7q5 0 5-5t-5-5z" fill="#102536" fill-rule="evenodd"/>
+<text x="169" y="155" fill="#f2f8fb" font-size="24" font-weight="700">Badia Padel Tour</text>
+<text x="170" y="175" fill="#8caebe" font-size="13" letter-spacing="2">BPT · RESERVAS</text>
+<rect x="818" y="141" width="125" height="33" rx="8" fill="#213e4e"/>
+<text x="880" y="163" text-anchor="middle" fill="#b9f05a" font-size="15" font-weight="700">Pistas</text>
+<text x="1016" y="163" text-anchor="middle" fill="#b5cbd6" font-size="15">Reservas</text>
+<path d="M108 193H1090" stroke="#2b485a"/>
+<text x="112" y="228" font-size="25" font-weight="700" fill="#f3f8fa">Seleccionar pista</text>
+<text x="113" y="251" font-size="15" fill="#91b1c1">Consulta las pistas y elige una franja</text>
+<rect x="112" y="269" width="547" height="42" rx="9" fill="#142e40" stroke="#31556a"/>
+<path d="M131 280v18h18v-18z M131 286h18 M136 277v6 M144 277v6" stroke="#91cadc" stroke-width="1.7" fill="none"/>
+<text x="161" y="296" fill="#d5e6ed" font-size="16">Fecha de reserva</text>
+<path d="M632 285l6 6 6-6" fill="none" stroke="#94b7c8" stroke-width="2"/>
+<rect x="112" y="323" width="547" height="82" rx="12" fill="#193b43" stroke="#a5e842" stroke-width="2"/><g transform="translate(125 333)"><rect width="102" height="62" rx="5" fill="#0b2538"/><rect x="5" y="5" width="92" height="52" rx="2" fill="url(#court)" stroke="#61bad3" stroke-width="1"/><g stroke="#c1edf4" stroke-width="1.1" fill="none"><path d="M51 5V57" stroke-width="2"/><path d="M20.400000000000002 5V57 M81.60000000000001 5V57 M20.400000000000002 31H81.60000000000001"/></g></g>
+<text x="242" y="355" fill="#eef6fa" font-size="20" font-weight="700">Pista 01</text>
+<text x="242" y="377" fill="#96b6c5" font-size="14">Pádel · Cubierta</text>
+<rect x="531" y="350" width="109" height="28" rx="14" fill="#a5e842"/>
+<text x="585" y="369" text-anchor="middle" fill="#163024" font-size="13" font-weight="700">Elegida</text><rect x="112" y="417" width="547" height="82" rx="12" fill="#142b3c" stroke="#2b4a5d" stroke-width="1"/><g transform="translate(125 427)"><rect width="102" height="62" rx="5" fill="#0b2538"/><rect x="5" y="5" width="92" height="52" rx="2" fill="url(#court)" stroke="#61bad3" stroke-width="1"/><g stroke="#c1edf4" stroke-width="1.1" fill="none"><path d="M51 5V57" stroke-width="2"/><path d="M20.400000000000002 5V57 M81.60000000000001 5V57 M20.400000000000002 31H81.60000000000001"/></g></g>
+<text x="242" y="449" fill="#eef6fa" font-size="20" font-weight="700">Pista 02</text>
+<text x="242" y="471" fill="#96b6c5" font-size="14">Pádel · Cubierta</text>
+<rect x="531" y="444" width="109" height="28" rx="14" fill="#21495a"/>
+<text x="585" y="463" text-anchor="middle" fill="#a6d9e8" font-size="13" font-weight="700">Disponible</text><rect x="112" y="511" width="547" height="82" rx="12" fill="#142b3c" stroke="#2b4a5d" stroke-width="1"/><g transform="translate(125 521)"><rect width="102" height="62" rx="5" fill="#0b2538"/><rect x="5" y="5" width="92" height="52" rx="2" fill="url(#court)" stroke="#61bad3" stroke-width="1"/><g stroke="#c1edf4" stroke-width="1.1" fill="none"><path d="M51 5V57" stroke-width="2"/><path d="M20.400000000000002 5V57 M81.60000000000001 5V57 M20.400000000000002 31H81.60000000000001"/></g></g>
+<text x="242" y="543" fill="#eef6fa" font-size="20" font-weight="700">Pista 03</text>
+<text x="242" y="565" fill="#96b6c5" font-size="14">Pádel · Exterior</text>
+<rect x="531" y="538" width="109" height="28" rx="14" fill="#21495a"/>
+<text x="585" y="557" text-anchor="middle" fill="#a6d9e8" font-size="13" font-weight="700">Disponible</text><rect x="112" y="610" width="547" height="28" rx="7" fill="url(#lime)"/>
+<text x="385" y="629" text-anchor="middle" fill="#173127" font-size="15" font-weight="700">Continuar con la reserva →</text>
+<path d="M681 215V631" stroke="#29485b"/>
+<rect x="703" y="214" width="382" height="424" rx="14" fill="#102637" stroke="#315267"/>
+<text x="723" y="250" fill="#eff8fb" font-size="23" font-weight="700">Agenda de pistas</text>
+<text x="723" y="274" fill="#9abac9" font-size="14">Disponibilidad por horario</text>
+<path d="M723 291H1065" stroke="#29485b"/>
+<text x="727" y="315" fill="#8daebe" font-size="12" font-weight="700">HORA</text>
+<text x="809" y="315" fill="#8daebe" font-size="12" font-weight="700">PISTA 01</text>
+<text x="893" y="315" fill="#8daebe" font-size="12" font-weight="700">02</text>
+<text x="977" y="315" fill="#8daebe" font-size="12" font-weight="700">03</text><text x="726" y="352" fill="#b8cdd7" font-size="15">16:00</text><rect x="803" y="328" width="73" height="34" rx="6" fill="#174458" stroke="#29647a"/><text x="839.5" y="350" text-anchor="middle" fill="#b7e0eb" font-size="12">Libre</text><rect x="886" y="328" width="73" height="34" rx="6" fill="#24576c" stroke="#3c7084"/><text x="922.5" y="350" text-anchor="middle" fill="#b7e0eb" font-size="12">Ocupada</text><rect x="969" y="328" width="73" height="34" rx="6" fill="#174458" stroke="#29647a"/><text x="1005.5" y="350" text-anchor="middle" fill="#b7e0eb" font-size="12">Libre</text><text x="726" y="400" fill="#b8cdd7" font-size="15">17:00</text><rect x="803" y="376" width="73" height="34" rx="6" fill="#24576c" stroke="#3c7084"/><text x="839.5" y="398" text-anchor="middle" fill="#b7e0eb" font-size="12">Ocupada</text><rect x="886" y="376" width="73" height="34" rx="6" fill="#24576c" stroke="#3c7084"/><text x="922.5" y="398" text-anchor="middle" fill="#b7e0eb" font-size="12">Ocupada</text><rect x="969" y="376" width="73" height="34" rx="6" fill="#174458" stroke="#29647a"/><text x="1005.5" y="398" text-anchor="middle" fill="#b7e0eb" font-size="12">Libre</text><text x="726" y="448" fill="#b8cdd7" font-size="15">18:00</text><rect x="803" y="424" width="73" height="34" rx="6" fill="#9bd940" stroke="#b5f05b"/><path d="M830 441l6 6 13-14" stroke="#183727" stroke-width="3" fill="none" stroke-linecap="round"/><rect x="886" y="424" width="73" height="34" rx="6" fill="#174458" stroke="#29647a"/><text x="922.5" y="446" text-anchor="middle" fill="#b7e0eb" font-size="12">Libre</text><rect x="969" y="424" width="73" height="34" rx="6" fill="#24576c" stroke="#3c7084"/><text x="1005.5" y="446" text-anchor="middle" fill="#b7e0eb" font-size="12">Ocupada</text><text x="726" y="496" fill="#b8cdd7" font-size="15">19:00</text><rect x="803" y="472" width="73" height="34" rx="6" fill="#174458" stroke="#29647a"/><text x="839.5" y="494" text-anchor="middle" fill="#b7e0eb" font-size="12">Libre</text><rect x="886" y="472" width="73" height="34" rx="6" fill="#9bd940" stroke="#b5f05b"/><path d="M913 489l6 6 13-14" stroke="#183727" stroke-width="3" fill="none" stroke-linecap="round"/><rect x="969" y="472" width="73" height="34" rx="6" fill="#24576c" stroke="#3c7084"/><text x="1005.5" y="494" text-anchor="middle" fill="#b7e0eb" font-size="12">Ocupada</text><text x="726" y="544" fill="#b8cdd7" font-size="15">20:00</text><rect x="803" y="520" width="73" height="34" rx="6" fill="#24576c" stroke="#3c7084"/><text x="839.5" y="542" text-anchor="middle" fill="#b7e0eb" font-size="12">Ocupada</text><rect x="886" y="520" width="73" height="34" rx="6" fill="#174458" stroke="#29647a"/><text x="922.5" y="542" text-anchor="middle" fill="#b7e0eb" font-size="12">Libre</text><rect x="969" y="520" width="73" height="34" rx="6" fill="#174458" stroke="#29647a"/><text x="1005.5" y="542" text-anchor="middle" fill="#b7e0eb" font-size="12">Libre</text><circle cx="731" cy="595" r="5" fill="#3c8299"/><text x="743" y="600" font-size="13" fill="#9dbbc9">Libre / ocupada</text>
+<circle cx="891" cy="595" r="5" fill="#a5e842"/><text x="903" y="600" font-size="13" fill="#9dbbc9">Seleccionada</text>
+</g></svg>
